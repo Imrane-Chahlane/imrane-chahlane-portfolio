@@ -1,0 +1,9 @@
+{
+  "name": "imrane/portfolio-backend",
+  "description": "Backend PHP/MySQL for Imrane Chahlane dynamic portfolio.",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}
